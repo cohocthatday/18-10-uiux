@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./admin.css">
+</head>
+
+<body>
+    <div class="admin-container">
+        <h2>Trang quản trị</h2>
+        <button class="logout-btn" id="logoutBtn">Đăng xuất</button>
+
+        <h3>Quản lý Người dùng</h3>
+        <table id="userTable">
+            <thead>
+                <tr>
+                    <th>Họ tên</th>
+                    <th>Email</th>
+                    <th>Vai trò</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <form id="userForm">
+            <input type="text" id="name" placeholder="Họ tên" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="role" placeholder="Vai trò" required>
+            <button id="saveBtn" type="submit">Lưu</button>
+        </form>
+
+        <h3>Quản lý Sản phẩm</h3>
+        <table id="productTable">
+            <thead>
+                <tr>
+                    <th>Tên</th>
+                    <th>Giá</th>
+                    <th>Mô tả</th>
+                    <th>Ảnh</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <form id="productForm">
+            <input type="text" id="pname" placeholder="Tên sản phẩm" required>
+            <input type="number" id="pprice" placeholder="Giá" required>
+            <input type="text" id="pdesc" placeholder="Mô tả" required>
+            <input type="text" id="pimage" placeholder="URL ảnh" required>
+            <button id="saveProductBtn" type="submit">Lưu sản phẩm</button>
+        </form>
+    </div>
+
+    <script src="./admin.js"></script>
+</body>
+
+</html>
